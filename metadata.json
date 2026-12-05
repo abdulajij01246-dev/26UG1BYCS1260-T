@@ -1,0 +1,6 @@
+{
+  "name": "CodeQuest | Sample Event Page",
+  "description": "A responsive, pure HTML and CSS one-page coding event website built for BMSIT Web Development Assignment 1.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

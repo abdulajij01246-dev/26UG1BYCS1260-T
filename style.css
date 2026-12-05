@@ -1,0 +1,243 @@
+/* =========================================================
+   CodeQuest — External Stylesheet (style.css)
+   Theme: Dark Navy, Blue, and Purple
+   ========================================================= */
+
+/* Reset & Box-Sizing */
+* {
+  box-sizing: border-box;
+}
+
+/* Body Typography & Theme */
+body {
+  font-family: sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  background-color: #080d1a;
+  color: #e2e8f0;
+}
+
+/* Header Styling using ID selector & Hexadecimal colour */
+#main-header {
+  background-color: #0f172a;
+  text-align: center;
+  padding: 48px 20px;
+  border-bottom: 3px solid #6366f1;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.45);
+}
+
+/* H1 Typography (rem unit & uppercase) */
+h1 {
+  font-size: 2.5rem;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin: 0 0 12px 0;
+  color: #f8fafc;
+}
+
+.tagline {
+  font-size: 1.1rem;
+  color: #a5b4fc;
+  margin: 0;
+}
+
+/* Main Content Area (% unit: width must be 80%) */
+main {
+  width: 80%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 36px 0;
+}
+
+/* H2 Headings (center-aligned, underlined, rgb() colour format) */
+h2 {
+  text-align: center;
+  text-decoration: underline;
+  text-underline-offset: 8px;
+  text-decoration-color: #8b5cf6;
+  color: rgb(196, 181, 253);
+  font-size: 1.75rem;
+  margin-top: 0;
+  margin-bottom: 24px;
+}
+
+/* H3 Headings (hsl() colour format — overridden on CodeSprint by inline style) */
+h3 {
+  color: hsl(265, 90%, 78%);
+  font-size: 1.35rem;
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+/* About Section Card */
+#about {
+  background-color: #111827;
+  border: 1px solid #1e293b;
+  border-radius: 12px;
+  padding: 28px;
+  margin-bottom: 40px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+#about p {
+  margin-bottom: 14px;
+  color: #cbd5e1;
+}
+
+.motto {
+  background-color: #1e1b4b;
+  border-left: 4px solid #a855f7;
+  padding: 12px 16px;
+  border-radius: 0 8px 8px 0;
+  color: #e9d5ff;
+}
+
+.disclaimer {
+  color: #94a3b8;
+  margin-bottom: 0;
+}
+
+/* Events Grid Layout */
+#events {
+  margin-bottom: 40px;
+}
+
+.events-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* Event Card Box Model using Class Selector */
+.event-card {
+  background-color: #131c31;
+  border: 2px solid #4c1d95;
+  border-radius: 14px;
+  padding: 20px;
+  margin: 15px;
+  flex: 1 1 260px;
+  max-width: 330px;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.6);
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.event-card:hover {
+  transform: translateY(-4px);
+  border-color: #8b5cf6;
+  box-shadow: 0 14px 30px rgba(99, 102, 241, 0.25);
+}
+
+.event-card p {
+  color: #cbd5e1;
+  margin-bottom: 12px;
+}
+
+.team-size {
+  color: #a5b4fc;
+  margin-bottom: 0;
+}
+
+/* Contact Section & List Styling */
+#contact {
+  margin-bottom: 36px;
+}
+
+.contact-list {
+  list-style-type: none;
+  padding: 0;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.contact-list li {
+  background-color: #111827;
+  border-left: 4px solid #8b5cf6;
+  padding: 14px 18px;
+  margin-bottom: 12px;
+  border-radius: 0 8px 8px 0;
+  color: #e2e8f0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.contact-list li i {
+  color: #38bdf8;
+  margin-right: 12px;
+  width: 18px;
+  text-align: center;
+}
+
+/* Action Buttons (padding in em, rounded corners, border removed, hover effect) */
+#actions {
+  margin-bottom: 40px;
+}
+
+.button-group {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+}
+
+.btn {
+  padding: 0.85em 1.75em;
+  border-radius: 8px;
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ffffff;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.btn-primary {
+  background-color: #4f46e5;
+}
+
+.btn-primary:hover {
+  background-color: #6366f1;
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background-color: #7c3aed;
+}
+
+.btn-secondary:hover {
+  background-color: #9333ea;
+  transform: translateY(-2px);
+}
+
+/* Footer Layout (font-size is set via internal CSS in index.html) */
+footer {
+  background-color: #0f172a;
+  border-top: 2px solid #312e81;
+  text-align: center;
+  padding: 20px;
+  color: #94a3b8;
+}
+
+footer p {
+  margin: 0;
+}
+
+/* Responsive Adjustments for Smaller Screens */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 2rem;
+  }
+
+  #about {
+    padding: 20px;
+  }
+
+  .btn {
+    width: 100%;
+    justify-content: center;
+  }
+}

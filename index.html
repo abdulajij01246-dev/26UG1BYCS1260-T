@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeQuest | Sample Event Page</title>
+  <meta name="description" content="A responsive, pure HTML and CSS one-page coding event website built for BMSIT Web Development Assignment 1.">
+  <meta property="og:title" content="CodeQuest | Sample Event Page">
+  <meta property="og:description" content="A responsive, pure HTML and CSS one-page coding event website built for BMSIT Web Development Assignment 1.">
+  <meta property="og:type" content="website">
+
+  <!-- Font Awesome CDN for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Internal CSS: Sets the footer font size -->
+  <style>
+    footer {
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 1. Header Section -->
+  <header id="main-header">
+    <h1>CodeQuest</h1>
+    <p class="tagline">Decode Challenges. Build the Future. Three Days of Pure Logic &amp; Innovation.</p>
+  </header>
+
+  <!-- Main Content Wrapper (80% width in style.css) -->
+  <main>
+
+    <!-- 2. About the Event Section -->
+    <section id="about">
+      <h2>About the Event</h2>
+      <p>
+        Welcome to CodeQuest, an annual inter-collegiate coding and technology festival designed to spark creativity, algorithmic thinking, and teamwork. Running from <strong>Day 1<sup>st</sup> to Day 3<sup>rd</sup></strong>, this three-day celebration features competitive programming sprints, engineering challenges, and mind-bending logic rounds.
+      </p>
+      <p>
+        This sample event is open to <em>every</em> learner.
+      </p>
+      <p class="motto">
+        Event Motto: <i>"योगः कर्मसु कौशलम्"</i> — Excellence in every line of code.
+      </p>
+      <p class="disclaimer">
+        <em>This is a practice page and is <strong>not linked to any real event</strong></em>.
+      </p>
+    </section>
+
+    <!-- 3. Events Section -->
+    <section id="events">
+      <h2>Events</h2>
+      <div class="events-grid">
+
+        <!-- Event 1: CodeSprint (with inline CSS on h3) -->
+        <div class="event-card">
+          <h3 style="color: #38bdf8;">CodeSprint</h3>
+          <p>Race against the clock to solve algorithmic puzzles and debug tricky code.</p>
+          <p class="team-size">Team Size: <b>2 Members</b></p>
+        </div>
+
+        <!-- Event 2: H2O Rocket Launch (using <sub>) -->
+        <div class="event-card">
+          <h3>H<sub>2</sub>O Rocket Launch</h3>
+          <p>Design and launch a pressurized water-powered rocket for maximum altitude and precision.</p>
+          <p class="team-size">Team Size: <b>3–4 Members</b></p>
+        </div>
+
+        <!-- Event 3: Math Mania (using <sup>) -->
+        <div class="event-card">
+          <h3>Math Mania</h3>
+          <p>Crack rapid-fire geometry and logic puzzles using identities like a<sup>2</sup> + b<sup>2</sup> = c<sup>2</sup>.</p>
+          <p class="team-size">Team Size: <b>1–2 Members</b></p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 4. Contact Section -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <ul class="contact-list">
+        <li><i class="fa-solid fa-envelope"></i> sample@example.com</li>
+        <li><i class="fa-solid fa-phone"></i> 00000 00000</li>
+        <li><i class="fa-solid fa-location-dot"></i> Room 101</li>
+      </ul>
+    </section>
+
+    <!-- 5. Action Buttons Section -->
+    <section id="actions">
+      <div class="button-group">
+        <button type="button" class="btn btn-primary">
+          <i class="fa-solid fa-compass"></i> Explore Events
+        </button>
+        <button type="button" class="btn btn-secondary">
+          <i class="fa-solid fa-layer-group"></i> View Rounds
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 6. Footer Section -->
+  <footer>
+    <p>&copy; CodeQuest — practice page by [Your Name]</p>
+  </footer>
+
+  <!--
+    Task 7 (Debug the Cascade):
+    The inline style on the CodeSprint <h3> (style="color: #38bdf8;") wins over the
+    external CSS rule (h3 { color: hsl(265, 90%, 78%); }) in style.css because inline
+    styles have higher CSS specificity (1,0,0,0) than an element type selector (0,0,0,1).
+    In the browser's CSS Cascade, inline styles directly attached to an HTML element
+    override rules defined in external or internal stylesheets unless !important is used.
+  -->
+</body>
+</html>
